@@ -1,0 +1,89 @@
+/* Reset default browser margins */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* Main heading */
+h1 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* Button container */
+#choices {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+/* Buttons (choices) */
+#choices button {
+  font-size: 2rem;
+  padding: 15px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #1e90ff;
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+#choices button:hover {
+  background: #63b3ff;
+  transform: scale(1.1);
+}
+
+#choices button:active {
+  background: #0b6bd3;
+  transform: scale(1);
+}
+
+/* Display sections */
+#playerDisplay,
+#computerDisplay,
+#resultDisplay {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+#resultDisplay {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+/* Scoreboard */
+.scoreDisplay {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+#playerScoreDisplay{
+  font-weight: bold;
+  color: #00ffae;
+}
+
+#computerScoreDisplay{
+  font-weight: bold;
+  color: #ffaaff;
+}
+
+/* Add subtle shadow and spacing */
+button, .scoreDisplay, #resultDisplay {
+  text-shadow: 0 0 5px rgba(0,0,0,0.4);
+}
